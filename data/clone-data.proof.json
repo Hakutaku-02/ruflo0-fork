@@ -1,20 +1,20 @@
 {
   "schema": "ruflo-ecosystem-proof/v2",
-  "generated_at": "2026-12-15T01:38:07.615Z",
+  "generated_at": "2026-12-27T13:14:09.078Z",
   "sources": {
     "github_clones": "https://api.github.com/repos/{owner}/{repo}/traffic/clones (14-day rolling window)",
     "npm_downloads": "https://api.npmjs.org/downloads/range/last-year/{pkg}"
   },
   "latest_snapshot": {
-    "id": "2026-12-15T01:38:07.615Z-3f97a0f2",
-    "captured_at": "2026-12-15T01:38:07.615Z",
+    "id": "2026-12-27T13:14:09.078Z-0057b54f",
+    "captured_at": "2026-12-27T13:14:09.078Z",
     "clones_14d": 0,
     "unique_cloners_14d": 0,
-    "npm_downloads_12mo_headline": 17991208,
-    "headline": "18.0M npm downloads · 0k git clones (14d)"
+    "npm_downloads_12mo_headline": 18667076,
+    "headline": "18.7M npm downloads · 0k git clones (14d)"
   },
-  "ledger_snapshot_count": 23,
-  "ledger_sha256": "4cfa61a878986ee27ea233e9f1bc0b68bd01af02ac4560cad7670803f5892a9d",
+  "ledger_snapshot_count": 24,
+  "ledger_sha256": "65d21795e8a5c2bcd45003923f6ffe9d41e93e26a144627e2a2c84567c15926c",
   "ledger_path": "data/clone-data.ledger.json",
   "rvf_path": "data/clone-data.rvf"
 }
